@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://basilik-dev.github.io/chinar/sitemap.xml
